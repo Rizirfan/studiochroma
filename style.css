@@ -1,0 +1,186 @@
+/* Custom CSS Variables */
+:root {
+    --primary-color: #000000;
+    --secondary-color: #ffffff;
+    --text-color: #333333;
+    --light-gray: #f8f9fa;
+    --gray-500: #6c757d;
+}
+
+/* Global Styles */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 300;
+}
+
+.bg-black {
+    background-color: var(--primary-color) !important;
+}
+
+.text-white {
+    color: var(--secondary-color) !important;
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.3s ease;
+}
+
+.navbar .nav-link {
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--gray-500);
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+/* Hero Sections */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: relative;
+    z-index: 2;
+    background-color: rgba(0, 0, 0, 0.4);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero-section .bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+}
+
+.services-hero, .contact-hero {
+    height: 50vh;
+    background-color: var(--primary-color);
+    background-size: cover;
+    background-position: center;
+}
+
+.services-hero {
+    background-image: url('../images/services-bg-opt.jpg');
+}
+
+.contact-hero {
+    background-image: url('../images/contact-bg-opt.jpg');
+}
+
+/* Buttons */
+.btn {
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-width: 2px;
+}
+
+.btn-outline-light:hover {
+    color: var(--primary-color) !important;
+    background-color: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+}
+
+.btn-dark {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.btn-dark:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+/* Sections */
+section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Portfolio & Cards */
+.portfolio-item, .pricing-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.portfolio-item:hover, .pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-grid img {
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Forms */
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.25rem rgba(0, 0, 0, 0.25);
+    border-color: var(--primary-color);
+}
+
+/* Google Maps */
+.google-map-container {
+    overflow: hidden;
+    position: relative;
+    height: 450px;
+    border-radius: 5px;
+}
+
+.google-map-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Accessibility (WCAG 2.1) & SEO */
+a:focus, button:focus {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 3rem;
+    }
+
+    .hero-section .lead {
+        font-size: 1.25rem;
+    }
+    .carousel-inner{
+        font-size: 1.25rem;
+    }
+}
